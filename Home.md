@@ -1,3 +1,3 @@
 Welcome to the got-weed wiki!
 
-Other online stores: [stores](stores)
+Other [online stores](Online stores)
